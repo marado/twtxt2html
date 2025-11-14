@@ -51,7 +51,6 @@ twtxt2html converts a twtxt feed to a static HTML page
 				  </time>
 				</a>
 				<span>&nbsp;{{ $twt.Created | time }}</span>
-				<a class="u-search" href="https://search.twtxt.net/twt/{{ $twt.Hash }}">(search)</a>
 			  </div>
 			</div>
 			<div class="e-content">
