@@ -1,6 +1,6 @@
 module go.yarn.social/twtxt2html
 
-go 1.19
+go 1.23
 
 require (
 	git.mills.io/prologic/go-gopher v0.0.0-20220331140345-72e36e5710a1
@@ -10,12 +10,12 @@ require (
 	github.com/makeworld-the-better-one/go-gemini v0.13.0
 	github.com/microcosm-cc/bluemonday v1.0.21
 	github.com/sasha-s/go-deadlock v0.3.1
-	github.com/sirupsen/logrus v1.9.0
+	github.com/sirupsen/logrus v1.9.3
 	github.com/spf13/pflag v1.0.5
-	github.com/stretchr/testify v1.8.0
+	github.com/stretchr/testify v1.10.0
 	github.com/yuin/goldmark v1.4.13
-	go.yarn.social/lextwt v0.0.0-20230225213849-16642df03ed6
-	go.yarn.social/types v0.0.0-20230129042829-96789c694b24
+	go.yarn.social/lextwt v0.2.1
+	go.yarn.social/types v0.0.0-20260702023758-2287dbd78bc1
 )
 
 require (
@@ -34,10 +34,9 @@ require (
 	github.com/petermattis/goid v0.0.0-20220824145935-af5520614cb6 // indirect
 	github.com/pmezard/go-difflib v1.0.0 // indirect
 	github.com/writeas/go-strip-markdown/v2 v2.1.1 // indirect
-	golang.org/x/crypto v0.1.0 // indirect
-	golang.org/x/net v0.1.0 // indirect
-	golang.org/x/sys v0.1.0 // indirect
-	golang.org/x/text v0.4.0 // indirect
+	golang.org/x/crypto v0.33.0 // indirect
+	golang.org/x/net v0.21.0 // indirect
+	golang.org/x/sys v0.30.0 // indirect
+	golang.org/x/text v0.22.0 // indirect
 	gopkg.in/yaml.v3 v3.0.1 // indirect
-
 )
